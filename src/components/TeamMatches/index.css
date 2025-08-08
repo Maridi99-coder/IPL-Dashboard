@@ -1,0 +1,57 @@
+/* Write your CSS here */
+
+.team-matches-container {
+  display: flex;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+.rcb {
+  background-image: linear-gradient(to top, #1e293b, #a4261d);
+}
+
+.kkr {
+  background-image: linear-gradient(to top, #1e293b, #5755a5);
+}
+
+.kxp {
+  background-image: linear-gradient(to top, #1e293b, #d91c1f);
+}
+
+.csk {
+  background-image: linear-gradient(to top, #1e293b, #f7db00);
+}
+
+.rr {
+  background-image: linear-gradient(to top, #1e293b, #da237b);
+}
+
+.mi {
+  background-image: linear-gradient(to top, #1e293b, #13418b);
+}
+
+.srh {
+  background-image: linear-gradient(to top, #1e293b, #f26d22);
+}
+
+.dc {
+  background-image: linear-gradient(to top, #1e293b, #4f5db0);
+}
+
+.responsive-container {
+  width: 90%;
+  max-width: 1110px;
+  margin-top: 96px;
+}
+
+.team-banner {
+  width: 100%;
+}
+
+.recent-matches-list {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  padding-left: 0px;
+  margin-top: 32px;
+}

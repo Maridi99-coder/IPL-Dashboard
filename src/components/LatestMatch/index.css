@@ -1,0 +1,77 @@
+/* Write your CSS here */
+.latest-match-container {
+  margin-top: 24px;
+}
+
+.latest-match-heading {
+  color: #fff;
+  font-family: 'bree serif';
+  font-size: 16px;
+  display: block;
+}
+
+.latest-match-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 24px;
+  padding-bottom: 16px;
+  border-radius: 12px;
+  background-color: #0f172a;
+}
+
+.latest-match-details-logo-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 65%;
+  padding-left: 32px;
+  padding-right: 0px;
+}
+
+.latest-match-details-1 {
+  width: 48%;
+  align-items: flex-start;
+}
+
+.latest-match-team-name {
+  color: #fff;
+  font-size: 36px;
+  font-family: 'bree serif';
+}
+
+.latest-match-date {
+  color: #fff;
+  font-size: 24px;
+  font-family: 'bree serif';
+}
+
+.match-details {
+  color: #fff;
+  font-size: 16px;
+  font-family: 'bree serif';
+}
+
+.latest-match-team-logo {
+  max-width: 350px;
+  max-height: 250px;
+}
+
+.latest-match-details-2 {
+  width: 33%;
+  padding-left: 0px;
+  padding-right: 32px;
+  text-align: right;
+}
+
+.latest-match-details-label {
+  color: #fff;
+  font-size: 18px;
+  font-family: 'bree serif';
+}
+
+.latest-match-details-value {
+  color: #fff;
+  font-size: 14px;
+  font-family: 'bree serif';
+}
